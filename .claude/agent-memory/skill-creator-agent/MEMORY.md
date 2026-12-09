@@ -1,0 +1,1 @@
+- [Project meta-agent skill](project_meta_agent_skill.md) — /meta-agent runs the system prompt inline; global one left untouched
