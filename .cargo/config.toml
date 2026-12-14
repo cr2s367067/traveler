@@ -1,0 +1,4 @@
+# Defaults for local tests against the Compose stack; a real environment variable wins.
+[env]
+DATABASE_URL = { value = "postgres://traveler:traveler@127.0.0.1:5432/traveler", force = false }
+REDIS_URL = { value = "redis://127.0.0.1:6379", force = false }

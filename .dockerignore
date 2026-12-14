@@ -1,0 +1,10 @@
+target
+.git
+.agents
+.claude
+.specify
+specs
+prompts
+.env
+web/node_modules
+web/dist

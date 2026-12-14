@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = ["crates/core", "crates/mcp", "crates/api"]
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+
+[workspace.dependencies]
+# No LLM client crates here (spec FR-012): the user's assistant does the reasoning.
+# crates/mcp/tests/no_llm_deps.rs checks Cargo.lock for them.
+traveler-core = { path = "crates/core" }
+rmcp = "=3.13.0"
+tokio = { version = "1.54", features = ["full"] }
+axum = "0.8"
+tower-http = { version = "0.6", features = ["fs"] }
+tower = { version = "0.5", features = ["util"] }
+http-body-util = "0.1"
+notify = "9.0"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+schemars = { version = "1.2", features = ["chrono04", "uuid1"] }
+thiserror = "2.0"
+anyhow = "1.0"
+async-trait = "0.1"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+figment = { version = "0.10", features = ["env"] }
+dotenvy = "0.15"
+sqlx = { version = "0.9", default-features = false, features = ["postgres", "runtime-tokio", "chrono", "uuid", "json", "migrate", "macros"] }
+redis = { version = "1.8", features = ["tokio-comp", "connection-manager"] }
+jsonschema = { version = "0.66", default-features = false }
+json-patch = "6"
+uuid = { version = "1", features = ["v4", "serde"] }
+chrono = { version = "0.4", default-features = false, features = ["serde", "clock", "std"] }

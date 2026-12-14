@@ -1,0 +1,27 @@
+[package]
+name = "traveler-core"
+edition.workspace = true
+version.workspace = true
+
+[dependencies]
+async-trait.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+notify.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+schemars.workspace = true
+sqlx.workspace = true
+redis.workspace = true
+jsonschema.workspace = true
+json-patch.workspace = true
+uuid.workspace = true
+chrono.workspace = true
+
+[dev-dependencies]
+tempfile = "3"
+serde_json.workspace = true
+redis.workspace = true
+uuid.workspace = true
+sqlx.workspace = true

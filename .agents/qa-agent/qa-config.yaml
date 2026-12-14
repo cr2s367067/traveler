@@ -1,0 +1,21 @@
+max_retries: 3          # loop stops when loop_count > max_retries
+loop_count: 1
+current:
+  feature: specs/004-plan-viewer-site
+  unit: "US1 + US2 + US3 + Polish"
+history:
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "Foundational", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "Foundational", attempt: 1, verdict: FAIL, failures: 1, report: specs/001-mcp-prompts-skills/qa/foundational-attempt-1.md}
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "Foundational", attempt: 2, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "US1", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "US2", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "US3", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "US4", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/001-mcp-prompts-skills, unit: "Polish", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/002-plan-storage, unit: "Foundational", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/002-plan-storage, unit: "US1-US4 + Polish", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/003-destination-research, unit: "Setup + Foundational", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/003-destination-research, unit: "US1 + US2 + US3", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/003-destination-research, unit: "US4 + Polish", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/004-plan-viewer-site, unit: "Setup + US4", attempt: 1, verdict: PASS, failures: 0, report: null}
+  - {date: 2026-12-14, feature: specs/004-plan-viewer-site, unit: "US1 + US2 + US3 + Polish", attempt: 1, verdict: FAIL, failures: 1, report: specs/004-plan-viewer-site/qa/us1-us2-us3-polish-attempt-1.md}

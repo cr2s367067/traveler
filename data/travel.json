@@ -1,0 +1,1369 @@
+{
+ "source": "Traveler curated dataset v1 (2026-12). Costs are approximate per-person daily amounts in USD.",
+ "destinations": [
+  {
+   "id": "tokyo-jp",
+   "name": "Tokyo",
+   "country": "JP",
+   "lat": 35.6762,
+   "lng": 139.6503,
+   "interests": [
+    "food",
+    "culture",
+    "shopping",
+    "nightlife",
+    "art"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 3,
+    "max": 7
+   },
+   "details": {
+    "summary": "Huge, safe, efficient capital with endless food and distinct neighbourhoods.",
+    "daily_cost": {
+     "budget": 70,
+     "mid": 180,
+     "high": 450,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Narita (NRT) or Haneda (HND); trains to the city in 20–60 min.",
+     "getting_around": "Metro and JR lines; buy a Suica/PASMO card."
+    },
+    "best_months": [
+     3,
+     4,
+     10,
+     11
+    ],
+    "seasonal_notes": "Cherry blossom late March–early April is crowded; June is rainy; July–August hot and humid.",
+    "neighbourhoods": [
+     {
+      "name": "Shinjuku",
+      "description": "Transport hub, nightlife, good hotel choice."
+     },
+     {
+      "name": "Asakusa",
+      "description": "Older streets, Senso-ji temple, cheaper stays."
+     },
+     {
+      "name": "Shibuya",
+      "description": "Shopping, cafés, young crowd."
+     }
+    ]
+   }
+  },
+  {
+   "id": "kyoto-jp",
+   "name": "Kyoto",
+   "country": "JP",
+   "lat": 35.0116,
+   "lng": 135.7681,
+   "interests": [
+    "culture",
+    "history",
+    "food",
+    "nature"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 2,
+    "max": 5
+   },
+   "details": {
+    "summary": "Former capital with temples, gardens and traditional food.",
+    "daily_cost": {
+     "budget": 60,
+     "mid": 150,
+     "high": 400,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Kansai Airport (KIX) then Haruka express (~75 min), or Shinkansen from Tokyo (~2 h 15 min).",
+     "getting_around": "Buses and subway; many sights are walkable or by bike."
+    },
+    "best_months": [
+     3,
+     4,
+     5,
+     10,
+     11
+    ],
+    "seasonal_notes": "Peak crowds in cherry blossom and autumn leaves seasons (mid-Nov); summer is hot.",
+    "neighbourhoods": [
+     {
+      "name": "Gion",
+      "description": "Historic teahouse district, central."
+     },
+     {
+      "name": "Higashiyama",
+      "description": "Temples and old lanes."
+     },
+     {
+      "name": "Kyoto Station area",
+      "description": "Best for transport, many hotels."
+     }
+    ]
+   }
+  },
+  {
+   "id": "osaka-jp",
+   "name": "Osaka",
+   "country": "JP",
+   "lat": 34.6937,
+   "lng": 135.5023,
+   "interests": [
+    "food",
+    "nightlife",
+    "shopping"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 2,
+    "max": 4
+   },
+   "details": {
+    "summary": "Japan's street-food capital, lively and less formal than Tokyo.",
+    "daily_cost": {
+     "budget": 55,
+     "mid": 140,
+     "high": 350,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Kansai Airport (KIX), 45–70 min by train.",
+     "getting_around": "Metro; Kyoto and Nara are under an hour away."
+    },
+    "best_months": [
+     3,
+     4,
+     10,
+     11
+    ],
+    "seasonal_notes": "Hot humid summers; spring and autumn are best.",
+    "neighbourhoods": [
+     {
+      "name": "Namba",
+      "description": "Food streets and nightlife (Dotonbori)."
+     },
+     {
+      "name": "Umeda",
+      "description": "Transport hub, shopping."
+     },
+     {
+      "name": "Shinsekai",
+      "description": "Retro area, cheap eats."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hokkaido-sapporo-jp",
+   "name": "Sapporo (Hokkaido)",
+   "country": "JP",
+   "lat": 43.0618,
+   "lng": 141.3545,
+   "interests": [
+    "nature",
+    "outdoors",
+    "food"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 3,
+    "max": 7
+   },
+   "details": {
+    "summary": "Gateway to Hokkaido: snow, seafood and summer flower fields.",
+    "daily_cost": {
+     "budget": 60,
+     "mid": 150,
+     "high": 380,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "New Chitose Airport (CTS), 40 min by train.",
+     "getting_around": "Trains and car hire for the wider island."
+    },
+    "best_months": [
+     1,
+     2,
+     7,
+     8
+    ],
+    "seasonal_notes": "Snow Festival in early February; ski season Dec–Mar; mild summers.",
+    "neighbourhoods": [
+     {
+      "name": "Susukino",
+      "description": "Nightlife and ramen alley."
+     },
+     {
+      "name": "Odori",
+      "description": "Central park area, festivals."
+     }
+    ]
+   }
+  },
+  {
+   "id": "okinawa-naha-jp",
+   "name": "Okinawa (Naha)",
+   "country": "JP",
+   "lat": 26.2124,
+   "lng": 127.6809,
+   "interests": [
+    "beach",
+    "nature",
+    "food"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 3,
+    "max": 6
+   },
+   "details": {
+    "summary": "Subtropical islands with beaches, diving and a distinct Ryukyu culture.",
+    "daily_cost": {
+     "budget": 60,
+     "mid": 140,
+     "high": 350,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Naha Airport (OKA).",
+     "getting_around": "Monorail in Naha; hire a car for the island."
+    },
+    "best_months": [
+     4,
+     5,
+     10,
+     11
+    ],
+    "seasonal_notes": "Rainy season May–June; typhoons possible July–October.",
+    "neighbourhoods": [
+     {
+      "name": "Kokusai-dori",
+      "description": "Central Naha shopping and food street."
+     },
+     {
+      "name": "Onna",
+      "description": "Resort coast, beaches."
+     }
+    ]
+   }
+  },
+  {
+   "id": "taipei-tw",
+   "name": "Taipei",
+   "country": "TW",
+   "lat": 25.033,
+   "lng": 121.5654,
+   "interests": [
+    "food",
+    "culture",
+    "nightlife",
+    "nature"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 3,
+    "max": 5
+   },
+   "details": {
+    "summary": "Night markets, temples, hot springs and easy hikes, all by metro.",
+    "daily_cost": {
+     "budget": 45,
+     "mid": 110,
+     "high": 280,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Taoyuan Airport (TPE), 35–50 min by airport MRT.",
+     "getting_around": "MRT and buses with an EasyCard."
+    },
+    "best_months": [
+     3,
+     4,
+     10,
+     11,
+     12
+    ],
+    "seasonal_notes": "Hot wet summers and typhoons July–September; mild winters.",
+    "neighbourhoods": [
+     {
+      "name": "Ximending",
+      "description": "Young, busy, cheap stays."
+     },
+     {
+      "name": "Da'an",
+      "description": "Food, cafés, quieter."
+     },
+     {
+      "name": "Beitou",
+      "description": "Hot springs at the end of the red line."
+     }
+    ]
+   }
+  },
+  {
+   "id": "tainan-tw",
+   "name": "Tainan",
+   "country": "TW",
+   "lat": 22.9997,
+   "lng": 120.227,
+   "interests": [
+    "food",
+    "history",
+    "culture"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 2,
+    "max": 3
+   },
+   "details": {
+    "summary": "Taiwan's oldest city, known for snacks and temples.",
+    "daily_cost": {
+     "budget": 40,
+     "mid": 90,
+     "high": 200,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "High-speed rail from Taipei (~1 h 45 min) to Tainan HSR station, then shuttle.",
+     "getting_around": "Scooter, taxi or bike; the old town is walkable."
+    },
+    "best_months": [
+     11,
+     12,
+     1,
+     2,
+     3
+    ],
+    "seasonal_notes": "Hot most of the year; winter is pleasant and dry.",
+    "neighbourhoods": [
+     {
+      "name": "West Central",
+      "description": "Old town, temples and snack shops."
+     },
+     {
+      "name": "Anping",
+      "description": "Fort, old streets, seafood."
+     }
+    ]
+   }
+  },
+  {
+   "id": "hualien-tw",
+   "name": "Hualien (Taroko)",
+   "country": "TW",
+   "lat": 24.0136,
+   "lng": 121.6014,
+   "interests": [
+    "nature",
+    "outdoors"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 2,
+    "max": 4
+   },
+   "details": {
+    "summary": "Base for Taroko Gorge and the east coast.",
+    "daily_cost": {
+     "budget": 45,
+     "mid": 100,
+     "high": 220,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Train from Taipei (~2–3 h).",
+     "getting_around": "Tour bus, scooter or car hire for the gorge."
+    },
+    "best_months": [
+     3,
+     4,
+     5,
+     10,
+     11
+    ],
+    "seasonal_notes": "Typhoon season July–September; check trail closures after earthquakes.",
+    "neighbourhoods": [
+     {
+      "name": "Hualien city",
+      "description": "Night market and hotels."
+     },
+     {
+      "name": "Taroko",
+      "description": "Gorge trails and lodges."
+     }
+    ]
+   }
+  },
+  {
+   "id": "seoul-kr",
+   "name": "Seoul",
+   "country": "KR",
+   "lat": 37.5665,
+   "lng": 126.978,
+   "interests": [
+    "food",
+    "culture",
+    "shopping",
+    "nightlife"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 3,
+    "max": 6
+   },
+   "details": {
+    "summary": "Palaces, street food, design and late nights.",
+    "daily_cost": {
+     "budget": 55,
+     "mid": 130,
+     "high": 330,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Incheon (ICN), 45–60 min by AREX train.",
+     "getting_around": "Subway with a T-money card."
+    },
+    "best_months": [
+     4,
+     5,
+     9,
+     10
+    ],
+    "seasonal_notes": "Cold winters; hot rainy July–August.",
+    "neighbourhoods": [
+     {
+      "name": "Myeongdong",
+      "description": "Shopping and street food, central."
+     },
+     {
+      "name": "Hongdae",
+      "description": "Nightlife and indie scene."
+     },
+     {
+      "name": "Bukchon",
+      "description": "Hanok village near palaces."
+     }
+    ]
+   }
+  },
+  {
+   "id": "busan-kr",
+   "name": "Busan",
+   "country": "KR",
+   "lat": 35.1796,
+   "lng": 129.0756,
+   "interests": [
+    "beach",
+    "food",
+    "nature"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 2,
+    "max": 4
+   },
+   "details": {
+    "summary": "Port city with beaches, seafood markets and hillside villages.",
+    "daily_cost": {
+     "budget": 50,
+     "mid": 110,
+     "high": 260,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Gimhae Airport (PUS) or KTX from Seoul (~2 h 30 min).",
+     "getting_around": "Subway and buses."
+    },
+    "best_months": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "seasonal_notes": "Beach season July–August is busy.",
+    "neighbourhoods": [
+     {
+      "name": "Haeundae",
+      "description": "Main beach, hotels."
+     },
+     {
+      "name": "Nampo",
+      "description": "Markets and old town."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bangkok-th",
+   "name": "Bangkok",
+   "country": "TH",
+   "lat": 13.7563,
+   "lng": 100.5018,
+   "interests": [
+    "food",
+    "culture",
+    "nightlife",
+    "shopping"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 3,
+    "max": 5
+   },
+   "details": {
+    "summary": "Temples, street food and markets at low cost.",
+    "daily_cost": {
+     "budget": 35,
+     "mid": 90,
+     "high": 250,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Suvarnabhumi (BKK) or Don Mueang (DMK).",
+     "getting_around": "BTS Skytrain, MRT and river boats."
+    },
+    "best_months": [
+     11,
+     12,
+     1,
+     2
+    ],
+    "seasonal_notes": "Hot season March–May; rain June–October.",
+    "neighbourhoods": [
+     {
+      "name": "Sukhumvit",
+      "description": "Hotels, food, nightlife along the BTS."
+     },
+     {
+      "name": "Old Town",
+      "description": "Grand Palace and temples."
+     },
+     {
+      "name": "Silom",
+      "description": "Business area, night markets."
+     }
+    ]
+   }
+  },
+  {
+   "id": "chiang-mai-th",
+   "name": "Chiang Mai",
+   "country": "TH",
+   "lat": 18.7883,
+   "lng": 98.9853,
+   "interests": [
+    "culture",
+    "nature",
+    "food",
+    "outdoors"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 3,
+    "max": 6
+   },
+   "details": {
+    "summary": "Relaxed northern city with temples, mountains and cooking classes.",
+    "daily_cost": {
+     "budget": 30,
+     "mid": 70,
+     "high": 180,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Chiang Mai Airport (CNX), 1 h 15 min flight from Bangkok.",
+     "getting_around": "Songthaew shared taxis, scooters."
+    },
+    "best_months": [
+     11,
+     12,
+     1,
+     2
+    ],
+    "seasonal_notes": "Smoky haze February–April from crop burning.",
+    "neighbourhoods": [
+     {
+      "name": "Old City",
+      "description": "Temples inside the moat."
+     },
+     {
+      "name": "Nimman",
+      "description": "Cafés and modern stays."
+     }
+    ]
+   }
+  },
+  {
+   "id": "bali-id",
+   "name": "Bali",
+   "country": "ID",
+   "lat": -8.4095,
+   "lng": 115.1889,
+   "interests": [
+    "beach",
+    "nature",
+    "culture",
+    "outdoors"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 5,
+    "max": 10
+   },
+   "details": {
+    "summary": "Beaches, rice terraces, temples and surf.",
+    "daily_cost": {
+     "budget": 40,
+     "mid": 100,
+     "high": 300,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Ngurah Rai Airport (DPS).",
+     "getting_around": "Private driver or scooter; traffic is slow."
+    },
+    "best_months": [
+     4,
+     5,
+     6,
+     7,
+     8,
+     9
+    ],
+    "seasonal_notes": "Wet season November–March.",
+    "neighbourhoods": [
+     {
+      "name": "Ubud",
+      "description": "Rice terraces, culture, yoga."
+     },
+     {
+      "name": "Canggu",
+      "description": "Surf and cafés."
+     },
+     {
+      "name": "Seminyak",
+      "description": "Beach clubs and dining."
+     }
+    ]
+   }
+  },
+  {
+   "id": "singapore-sg",
+   "name": "Singapore",
+   "country": "SG",
+   "lat": 1.3521,
+   "lng": 103.8198,
+   "interests": [
+    "food",
+    "shopping",
+    "culture"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 2,
+    "max": 4
+   },
+   "details": {
+    "summary": "Clean, compact city-state with hawker food and gardens.",
+    "daily_cost": {
+     "budget": 80,
+     "mid": 200,
+     "high": 450,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Changi Airport (SIN), 30 min by MRT.",
+     "getting_around": "MRT and buses; very walkable."
+    },
+    "best_months": [
+     2,
+     3,
+     4,
+     7,
+     8
+    ],
+    "seasonal_notes": "Hot all year; wettest November–January.",
+    "neighbourhoods": [
+     {
+      "name": "Marina Bay",
+      "description": "Skyline and gardens."
+     },
+     {
+      "name": "Chinatown",
+      "description": "Hawker centres, cheaper stays."
+     }
+    ]
+   }
+  },
+  {
+   "id": "paris-fr",
+   "name": "Paris",
+   "country": "FR",
+   "lat": 48.8566,
+   "lng": 2.3522,
+   "interests": [
+    "art",
+    "food",
+    "culture",
+    "history",
+    "shopping"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 3,
+    "max": 6
+   },
+   "details": {
+    "summary": "Museums, cafés and architecture.",
+    "daily_cost": {
+     "budget": 90,
+     "mid": 220,
+     "high": 550,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "CDG or Orly; RER B to the centre (~35 min).",
+     "getting_around": "Metro and walking."
+    },
+    "best_months": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "seasonal_notes": "August: many local shops close; summer crowds at major sights.",
+    "neighbourhoods": [
+     {
+      "name": "Le Marais",
+      "description": "Central, galleries and food."
+     },
+     {
+      "name": "Saint-Germain",
+      "description": "Classic cafés, Left Bank."
+     },
+     {
+      "name": "Montmartre",
+      "description": "Hilltop village feel."
+     }
+    ]
+   }
+  },
+  {
+   "id": "rome-it",
+   "name": "Rome",
+   "country": "IT",
+   "lat": 41.9028,
+   "lng": 12.4964,
+   "interests": [
+    "history",
+    "food",
+    "art",
+    "culture"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 3,
+    "max": 5
+   },
+   "details": {
+    "summary": "Ancient sites, churches and long dinners.",
+    "daily_cost": {
+     "budget": 80,
+     "mid": 180,
+     "high": 450,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Fiumicino (FCO), Leonardo Express 32 min.",
+     "getting_around": "Walking, metro and buses."
+    },
+    "best_months": [
+     4,
+     5,
+     9,
+     10
+    ],
+    "seasonal_notes": "July–August hot and crowded; book Vatican and Colosseum ahead.",
+    "neighbourhoods": [
+     {
+      "name": "Centro Storico",
+      "description": "Pantheon, Navona, walkable."
+     },
+     {
+      "name": "Trastevere",
+      "description": "Restaurants and evening life."
+     },
+     {
+      "name": "Monti",
+      "description": "Near the Colosseum, boutiques."
+     }
+    ]
+   }
+  },
+  {
+   "id": "barcelona-es",
+   "name": "Barcelona",
+   "country": "ES",
+   "lat": 41.3874,
+   "lng": 2.1686,
+   "interests": [
+    "beach",
+    "art",
+    "food",
+    "nightlife"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 3,
+    "max": 5
+   },
+   "details": {
+    "summary": "Gaudí, beaches and late dinners.",
+    "daily_cost": {
+     "budget": 75,
+     "mid": 170,
+     "high": 420,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "El Prat (BCN), 25–40 min by train or bus.",
+     "getting_around": "Metro and walking."
+    },
+    "best_months": [
+     5,
+     6,
+     9,
+     10
+    ],
+    "seasonal_notes": "Summer crowds; pickpockets in busy areas.",
+    "neighbourhoods": [
+     {
+      "name": "Gothic Quarter",
+      "description": "Old town, central."
+     },
+     {
+      "name": "Eixample",
+      "description": "Modernist buildings, hotels."
+     },
+     {
+      "name": "Gràcia",
+      "description": "Local squares and bars."
+     }
+    ]
+   }
+  },
+  {
+   "id": "lisbon-pt",
+   "name": "Lisbon",
+   "country": "PT",
+   "lat": 38.7223,
+   "lng": -9.1393,
+   "interests": [
+    "food",
+    "history",
+    "culture",
+    "nightlife"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 3,
+    "max": 5
+   },
+   "details": {
+    "summary": "Hilly old city with trams, pastries and river views.",
+    "daily_cost": {
+     "budget": 65,
+     "mid": 150,
+     "high": 350,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Lisbon Airport (LIS), 20 min by metro.",
+     "getting_around": "Metro, trams and steep walks; Sintra by train."
+    },
+    "best_months": [
+     4,
+     5,
+     6,
+     9,
+     10
+    ],
+    "seasonal_notes": "Hot August; mild winters.",
+    "neighbourhoods": [
+     {
+      "name": "Alfama",
+      "description": "Old lanes and fado."
+     },
+     {
+      "name": "Baixa/Chiado",
+      "description": "Central, shopping."
+     },
+     {
+      "name": "Bairro Alto",
+      "description": "Nightlife."
+     }
+    ]
+   }
+  },
+  {
+   "id": "amsterdam-nl",
+   "name": "Amsterdam",
+   "country": "NL",
+   "lat": 52.3676,
+   "lng": 4.9041,
+   "interests": [
+    "art",
+    "culture",
+    "nightlife"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 2,
+    "max": 4
+   },
+   "details": {
+    "summary": "Canals, museums and cycling.",
+    "daily_cost": {
+     "budget": 90,
+     "mid": 200,
+     "high": 450,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Schiphol (AMS), 15–20 min by train.",
+     "getting_around": "Walking, trams and bikes."
+    },
+    "best_months": [
+     4,
+     5,
+     6,
+     9
+    ],
+    "seasonal_notes": "Tulip season April–mid May is busy.",
+    "neighbourhoods": [
+     {
+      "name": "Jordaan",
+      "description": "Canals and cafés."
+     },
+     {
+      "name": "De Pijp",
+      "description": "Markets and food."
+     }
+    ]
+   }
+  },
+  {
+   "id": "prague-cz",
+   "name": "Prague",
+   "country": "CZ",
+   "lat": 50.0755,
+   "lng": 14.4378,
+   "interests": [
+    "history",
+    "culture",
+    "nightlife"
+   ],
+   "budget": "budget",
+   "days": {
+    "min": 2,
+    "max": 4
+   },
+   "details": {
+    "summary": "Medieval centre, castle and beer halls.",
+    "daily_cost": {
+     "budget": 55,
+     "mid": 120,
+     "high": 300,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Václav Havel Airport (PRG), bus + metro ~40 min.",
+     "getting_around": "Trams and walking."
+    },
+    "best_months": [
+     4,
+     5,
+     9,
+     10,
+     12
+    ],
+    "seasonal_notes": "Christmas markets in December; summer crowds.",
+    "neighbourhoods": [
+     {
+      "name": "Old Town",
+      "description": "Central squares."
+     },
+     {
+      "name": "Malá Strana",
+      "description": "Below the castle."
+     },
+     {
+      "name": "Vinohrady",
+      "description": "Local cafés, quieter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "swiss-alps-interlaken-ch",
+   "name": "Interlaken (Swiss Alps)",
+   "country": "CH",
+   "lat": 46.6863,
+   "lng": 7.8632,
+   "interests": [
+    "nature",
+    "outdoors"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 3,
+    "max": 6
+   },
+   "details": {
+    "summary": "Base for Jungfrau region hikes, lakes and mountain trains.",
+    "daily_cost": {
+     "budget": 120,
+     "mid": 250,
+     "high": 550,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Train from Zurich (~2 h).",
+     "getting_around": "Swiss trains and cable cars; consider a travel pass."
+    },
+    "best_months": [
+     6,
+     7,
+     8,
+     9,
+     1,
+     2
+    ],
+    "seasonal_notes": "High trails open June–September; ski season December–March.",
+    "neighbourhoods": [
+     {
+      "name": "Interlaken",
+      "description": "Hotels and transport hub."
+     },
+     {
+      "name": "Lauterbrunnen",
+      "description": "Valley village with waterfalls."
+     }
+    ]
+   }
+  },
+  {
+   "id": "new-york-us",
+   "name": "New York City",
+   "country": "US",
+   "lat": 40.7128,
+   "lng": -74.006,
+   "interests": [
+    "art",
+    "food",
+    "culture",
+    "shopping",
+    "nightlife"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 3,
+    "max": 6
+   },
+   "details": {
+    "summary": "Museums, neighbourhoods and food from everywhere.",
+    "daily_cost": {
+     "budget": 120,
+     "mid": 280,
+     "high": 650,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "JFK, LaGuardia or Newark; 45–75 min to Manhattan.",
+     "getting_around": "Subway and walking."
+    },
+    "best_months": [
+     4,
+     5,
+     6,
+     9,
+     10,
+     12
+    ],
+    "seasonal_notes": "Hot humid July–August; cold winters.",
+    "neighbourhoods": [
+     {
+      "name": "Midtown",
+      "description": "Central, near major sights."
+     },
+     {
+      "name": "Lower East Side",
+      "description": "Food and nightlife."
+     },
+     {
+      "name": "Brooklyn (Williamsburg)",
+      "description": "Cafés and bars."
+     }
+    ]
+   }
+  },
+  {
+   "id": "honolulu-us",
+   "name": "Honolulu (Oahu)",
+   "country": "US",
+   "lat": 21.3069,
+   "lng": -157.8583,
+   "interests": [
+    "beach",
+    "nature",
+    "outdoors"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 4,
+    "max": 8
+   },
+   "details": {
+    "summary": "Beaches, hikes and surf on Oahu.",
+    "daily_cost": {
+     "budget": 110,
+     "mid": 250,
+     "high": 550,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Daniel K. Inouye Airport (HNL).",
+     "getting_around": "Hire a car for the island; TheBus is cheap."
+    },
+    "best_months": [
+     4,
+     5,
+     9,
+     10
+    ],
+    "seasonal_notes": "Big winter waves on the North Shore; trade winds year-round.",
+    "neighbourhoods": [
+     {
+      "name": "Waikiki",
+      "description": "Beach hotels, walkable."
+     },
+     {
+      "name": "North Shore",
+      "description": "Surf towns, quieter."
+     }
+    ]
+   }
+  },
+  {
+   "id": "san-francisco-us",
+   "name": "San Francisco",
+   "country": "US",
+   "lat": 37.7749,
+   "lng": -122.4194,
+   "interests": [
+    "food",
+    "culture",
+    "nature",
+    "art"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 2,
+    "max": 4
+   },
+   "details": {
+    "summary": "Hilly city by the bay with food, parks and day trips.",
+    "daily_cost": {
+     "budget": 120,
+     "mid": 260,
+     "high": 600,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "SFO, BART to downtown ~30 min.",
+     "getting_around": "BART, Muni, cable cars and walking."
+    },
+    "best_months": [
+     9,
+     10,
+     4,
+     5
+    ],
+    "seasonal_notes": "Foggy cool summers; September–October warmest.",
+    "neighbourhoods": [
+     {
+      "name": "Mission",
+      "description": "Food and murals."
+     },
+     {
+      "name": "North Beach",
+      "description": "Cafés near the waterfront."
+     }
+    ]
+   }
+  },
+  {
+   "id": "cancun-mx",
+   "name": "Cancún & Tulum",
+   "country": "MX",
+   "lat": 21.1619,
+   "lng": -86.8515,
+   "interests": [
+    "beach",
+    "history",
+    "nature"
+   ],
+   "budget": "mid",
+   "days": {
+    "min": 4,
+    "max": 8
+   },
+   "details": {
+    "summary": "Caribbean beaches, cenotes and Maya ruins.",
+    "daily_cost": {
+     "budget": 70,
+     "mid": 160,
+     "high": 400,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "Cancún Airport (CUN).",
+     "getting_around": "ADO buses or car hire along the coast."
+    },
+    "best_months": [
+     12,
+     1,
+     2,
+     3,
+     4
+    ],
+    "seasonal_notes": "Hurricane season June–November; sargassum seaweed some summers.",
+    "neighbourhoods": [
+     {
+      "name": "Hotel Zone",
+      "description": "Resort strip."
+     },
+     {
+      "name": "Tulum",
+      "description": "Ruins, boutique stays, cenotes."
+     }
+    ]
+   }
+  },
+  {
+   "id": "vancouver-ca",
+   "name": "Vancouver",
+   "country": "CA",
+   "lat": 49.2827,
+   "lng": -123.1207,
+   "interests": [
+    "nature",
+    "outdoors",
+    "food"
+   ],
+   "budget": "high",
+   "days": {
+    "min": 3,
+    "max": 5
+   },
+   "details": {
+    "summary": "Mountains and ocean next to a walkable city.",
+    "daily_cost": {
+     "budget": 100,
+     "mid": 220,
+     "high": 480,
+     "currency": "USD"
+    },
+    "logistics": {
+     "arrival": "YVR, Canada Line to downtown 25 min.",
+     "getting_around": "SkyTrain, buses and walking."
+    },
+    "best_months": [
+     6,
+     7,
+     8,
+     9
+    ],
+    "seasonal_notes": "Wet winters; skiing at Whistler December–April.",
+    "neighbourhoods": [
+     {
+      "name": "Downtown",
+      "description": "Central, near Stanley Park."
+     },
+     {
+      "name": "Gastown",
+      "description": "Old town, restaurants."
+     }
+    ]
+   }
+  }
+ ],
+ "origin_defaults": [
+  {
+   "origin": "US",
+   "language": "en-US",
+   "days": 7,
+   "budget": "mid",
+   "currency": "USD",
+   "likely": [
+    "cancun-mx",
+    "honolulu-us",
+    "paris-fr",
+    "rome-it",
+    "tokyo-jp",
+    "vancouver-ca"
+   ]
+  },
+  {
+   "origin": "JP",
+   "language": "ja-JP",
+   "days": 4,
+   "budget": "mid",
+   "currency": "JPY",
+   "likely": [
+    "taipei-tw",
+    "seoul-kr",
+    "honolulu-us",
+    "bangkok-th",
+    "singapore-sg"
+   ]
+  },
+  {
+   "origin": "TW",
+   "language": "zh-TW",
+   "days": 5,
+   "budget": "mid",
+   "currency": "TWD",
+   "likely": [
+    "tokyo-jp",
+    "osaka-jp",
+    "kyoto-jp",
+    "seoul-kr",
+    "bangkok-th",
+    "okinawa-naha-jp"
+   ]
+  },
+  {
+   "origin": "EU",
+   "language": "en",
+   "days": 5,
+   "budget": "mid",
+   "currency": "EUR",
+   "likely": [
+    "lisbon-pt",
+    "barcelona-es",
+    "rome-it",
+    "prague-cz",
+    "amsterdam-nl",
+    "new-york-us"
+   ]
+  }
+ ]
+}

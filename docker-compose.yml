@@ -1,0 +1,98 @@
+services:
+  server:
+    build:
+      context: .
+      dockerfile: docker/server.Dockerfile
+    image: traveler-server
+    ports:
+      - "127.0.0.1:8090:8090" # localhost only
+    environment:
+      PROMPTS_DIR: /app/prompts
+      MCP_BIND: 0.0.0.0:8090
+      PROMPTS_POLL: "1" # bind mounts on macOS can miss native file events
+      RUST_LOG: ${RUST_LOG:-info}
+      DATABASE_URL: postgres://traveler:traveler@postgres:5432/traveler
+      REDIS_URL: redis://redis:6379
+      SITE_URL: ${SITE_URL:-http://127.0.0.1:5173}
+    volumes:
+      - ./prompts:/app/prompts:ro
+    depends_on:
+      import:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      # Any HTTP answer from /mcp means the server is up.
+      test: ["CMD", "curl", "-s", "-o", "/dev/null", "http://127.0.0.1:8090/mcp"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Read-only site + API (feature 004). Plan links (SITE_URL) point here.
+  site:
+    build:
+      context: .
+      dockerfile: docker/site.Dockerfile
+    ports:
+      - "127.0.0.1:5173:5173" # localhost only
+    environment:
+      RUST_LOG: ${RUST_LOG:-info}
+      DATABASE_URL: postgres://traveler:traveler@postgres:5432/traveler
+      REDIS_URL: redis://redis:6379
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://127.0.0.1:5173/api/health"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # One-shot: loads data/travel.json (the only writer of travel data), then exits.
+  import:
+    image: traveler-server
+    command: ["traveler-import", "--file", "/app/data/travel.json"]
+    environment:
+      RUST_LOG: ${RUST_LOG:-info}
+      DATABASE_URL: postgres://traveler:traveler@postgres:5432/traveler
+      REDIS_URL: redis://redis:6379
+    volumes:
+      - ./data:/app/data:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:16
+    ports:
+      - "127.0.0.1:5432:5432"
+    environment:
+      POSTGRES_USER: traveler
+      POSTGRES_PASSWORD: traveler
+      POSTGRES_DB: traveler
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U traveler -d traveler"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  redis:
+    image: redis:7
+    ports:
+      - "127.0.0.1:6379:6379"
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+volumes:
+  pgdata:
